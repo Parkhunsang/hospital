@@ -576,7 +576,7 @@ body.door-locked {
     width: 1px;
     height: 50%;
     border-radius: $radius-pill;
-    background-color: rgba(136, 149, 182, 0.85);
+    background-color: rgba($color-primary, 0.85);
     content: "";
     transform: translateY(-50%);
   }
