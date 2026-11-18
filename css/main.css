@@ -613,7 +613,7 @@ body.door-locked {
   width: 1px;
   height: 50%;
   border-radius: 9999px;
-  background-color: rgba(136, 149, 182, 0.85);
+  background-color: rgba(27, 45, 90, 0.85);
   content: "";
   transform: translateY(-50%);
 }
