@@ -441,11 +441,7 @@ body.door-locked {
 
 .hero-3d__disease-item {
   width: 100%;
-
-  border-radius: $radius-md;
-  border: 1px solid $color-border;
-  background-color: $color-white;
-  box-shadow: $shadow-sm;
+  overflow: hidden;
   @media (max-width: $breakpoint-small) {
     flex: 0 0 auto;
     width: auto;
@@ -454,12 +450,17 @@ body.door-locked {
 
 .hero-3d__disease-link {
   display: flex;
+  padding: $space-md $space-ml;
   align-items: center;
   justify-content: space-between;
   @include text-body-lg;
+  border-radius: $radius-md;
   color: $color-primary;
+  border: 1px solid $color-border;
+  background-color: $color-white;
+  box-shadow: $shadow-sm;
   transition: all 0.3s ease-in-out;
-  padding: $space-md $space-ml;
+
   &::after {
     font-size: $font-base;
     color: $color-primary;

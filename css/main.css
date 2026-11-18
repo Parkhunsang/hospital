@@ -467,10 +467,7 @@ body.door-locked {
 
 .hero-3d__disease-item {
   width: 100%;
-  border-radius: 12px;
-  border: 1px solid #eef2f6;
-  background-color: #fff;
-  box-shadow: 0 4px 12px rgba(27, 45, 90, 0.04);
+  overflow: hidden;
 }
 @media (max-width: 640px) {
   .hero-3d__disease-item {
@@ -481,14 +478,18 @@ body.door-locked {
 
 .hero-3d__disease-link {
   display: flex;
+  padding: 16px 20px;
   align-items: center;
   justify-content: space-between;
   font-size: 1rem;
   font-weight: 700;
   line-height: 1.5;
+  border-radius: 12px;
   color: #1b2d5a;
+  border: 1px solid #eef2f6;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(27, 45, 90, 0.04);
   transition: all 0.3s ease-in-out;
-  padding: 16px 20px;
 }
 .hero-3d__disease-link::after {
   font-size: 1rem;
