@@ -78,22 +78,20 @@ $breakpoint-tablet: 768px;
 $breakpoint-large-tablet: 960px;
 $breakpoint-desktop: 1200px;
 
-// 타이포그래피 베이스 믹스인 (font-size, font-weight, line-height, letter-spacing 통합 제어)
-@mixin typo(
-  $size: $font-base,
+// 타이포그래피 베이스 믹스인
+@mixin typo($size: $font-base,
   $weight: 500,
   $line-height: $line-height-body,
-  $tracking: null
-) {
+  $tracking: null) {
   font-size: $size;
   font-weight: $weight;
   line-height: $line-height;
-  @if $tracking != null {
+
+  @if $tracking !=null {
     letter-spacing: $tracking;
   }
 }
 
-// 피그마 Text Style 1:1 매칭 핵심 프리셋 믹스인
 @mixin text-display {
   @include typo($font-4xl, 800, $line-height-heading, $letter-spacing-tight);
 }
@@ -152,11 +150,9 @@ $breakpoint-desktop: 1200px;
 @mixin hero-overlay($bg-url) {
   background-color: $color-primary;
   background-image:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(15, 26, 60, 0.85) 0%,
-      rgba(10, 19, 41, 0.9) 100%
-    ),
+      rgba(10, 19, 41, 0.9) 100%),
     url($bg-url);
   background-repeat: no-repeat;
   background-position: center;
