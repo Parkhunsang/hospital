@@ -19,6 +19,7 @@
     <link rel="stylesheet" href="css/layout.css" />
     <link rel="stylesheet" href="css/components.css" />
     <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/portfolio_guide.css" />
 
     <script
       defer
@@ -40,10 +41,11 @@
       defer
       src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"
     ></script>
-    <script defer src="./js/navi.js"></script>
-    <script defer src="./js/body-map.js"></script>
-    <script defer src="./js/main.js"></script>
-    <script defer src="./js/showcase-slider.js"></script>
+    <script defer src="js/navi.js"></script>
+    <script defer src="js/body-map.js"></script>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/showcase-slider.js"></script>
+    <script defer src="js/portfolio_guide.js"></script>
   </head>
 
   <body>
@@ -2214,5 +2216,30 @@
         </div>
       </div>
     </footer>
+    <div class="portfolio_guide_wrap">
+      <section class="portfolio_guide">
+        <button
+          type="button"
+          class="portfolio_guide_close"
+          aria-label="안내 닫기"
+        >
+          ×
+        </button>
+        <p class="portfolio_guide_eyebrow">Portfolio Guide</p>
+        <div class="portfolio_guide_content">
+          <div class="portfolio_guide_text">
+            <strong>현재 보고 있는 화면은 메인 페이지입니다.</strong>
+          </div>
+          <ul class="portfolio_guide_links">
+            <li><a href="./index.html" class="current">메인 페이지</a></li>
+            <li><a href="./disease/neck.html">서브 페이지 보기</a></li>
+            <li>
+              <a href="./reservation/reservation.html">상세 페이지 보기</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <button type="button" class="portfolio_guide_trigger">Flow Guide</button>
+    </div>
   </body>
 </html>
